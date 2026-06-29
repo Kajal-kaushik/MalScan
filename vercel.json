@@ -1,0 +1,14 @@
+{
+  "buildCommand": "cd backend && pip install -r requirements.txt",
+  "outputDirectory": "backend",
+  "env": {
+    "SECRET_KEY": "@SECRET_KEY",
+    "VIRUSTOTAL_API_KEY": "@VIRUSTOTAL_API_KEY",
+    "DATABASE_URL": "@DATABASE_URL"
+  },
+  "functions": {
+    "backend/app/main.py": {
+      "runtime": "python3.10"
+    }
+  }
+}
