@@ -7,8 +7,6 @@ Production-ready cybersecurity web application with sidebar layout, dark navy th
 ## Quick Start
 
 ### Backend (Terminal 1)
-```bash
-cd malscan3/backend
 
 # Windows PowerShell
 python -m venv venv
