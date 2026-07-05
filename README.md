@@ -25,12 +25,6 @@ npm install
 npm run dev
 ```
 
-Open: **http://localhost:3000**
-
-API Docs: **http://localhost:8000/docs**
-
----
-
 ## Environment Variables (`backend/.env`)
 
 | Variable | Description |
